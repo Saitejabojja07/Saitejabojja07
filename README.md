@@ -1,3 +1,6 @@
+![gitartwork](gitartwork.svg)
+
+
 <h1 align="center">
 Hi 👋 I'm Sai Teja Bojja
 </h1>
